@@ -8,7 +8,7 @@ The gamma=10 variance penalty punishes lottery books and a liquidation
 scores -100, so this ledger stays at low tide: 89% of equity in cash,
 gross exposure capped at 11% — BTC-PERP 5%, ETH-PERP 3.5%,
 SOL-PERP 2.5% (Hyperliquid perps, long-only, ~0.11x notional). It
-enters in $350 tranches per tick (clearing the >=10 window-fills gate
+enters in $120 tranches per tick (clearing the >=10 window-fills gate
 early), trims any name drifting 20% over target back to target, and
 hard-stops a name down 2.5% from average cost, benching it for the
 rest of that UTC day. Every race order is tagged `mf1.<commit8>.<n>`
